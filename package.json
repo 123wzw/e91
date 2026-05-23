@@ -1,0 +1,20 @@
+{
+  "name": "audio-spectrogram-app",
+  "version": "1.0.0",
+  "description": "音频频谱分析应用 - Rust Wasm + React + Node.js",
+  "scripts": {
+    "install-all": "npm install --prefix backend && npm install --prefix frontend",
+    "build-wasm": "cd audio-processor && build-wasm.bat",
+    "build-wasm:bash": "cd audio-processor && ./build-wasm.sh",
+    "dev:backend": "cd backend && npm start",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "start": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "keywords": ["audio", "wasm", "rust", "react", "fft"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
